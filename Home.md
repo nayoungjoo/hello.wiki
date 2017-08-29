@@ -7,6 +7,7 @@ Welcome to the hello wiki!
 
 >인용문
 ...
+
 		Circle circle1 = new Circle();
 
 		circle1.setId("1");
